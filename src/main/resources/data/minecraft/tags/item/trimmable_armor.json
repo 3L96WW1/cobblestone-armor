@@ -1,0 +1,9 @@
+{
+  "replace": false,
+  "values": [
+    "cobblestone_armor:cobblestone_helmet",
+    "cobblestone_armor:cobblestone_chestplate",
+    "cobblestone_armor:cobblestone_leggings",
+    "cobblestone_armor:cobblestone_boots"
+  ]
+}

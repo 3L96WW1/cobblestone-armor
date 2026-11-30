@@ -1,0 +1,12 @@
+# Gradle / Loom
+build/
+.gradle/
+run/
+
+# 本地脚本产物
+.research*
+__pycache__/
+
+# 编辑器
+.idea/
+*.iml

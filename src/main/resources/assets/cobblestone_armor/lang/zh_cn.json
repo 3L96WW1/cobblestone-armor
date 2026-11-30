@@ -1,0 +1,15 @@
+{
+  "item.cobblestone_armor.cobblestone_helmet": "圆石头盔",
+  "item.cobblestone_armor.cobblestone_chestplate": "圆石胸甲",
+  "item.cobblestone_armor.cobblestone_leggings": "圆石护腿",
+  "item.cobblestone_armor.cobblestone_boots": "圆石靴子",
+  "item.cobblestone_armor.tooltip.lore": "由圆石拼合而成，沉重而可靠",
+  "item.cobblestone_armor.tooltip.set.title": "套装效果",
+  "item.cobblestone_armor.tooltip.set.piece": "每件：移动速度 -3%",
+  "item.cobblestone_armor.tooltip.set.full": "四件：护甲韧性 +2，击退抗性 +10%",
+  "item.cobblestone_armor.tooltip.worn": "已穿戴 %s / %s 件",
+  "item.cobblestone_armor.cobblestone_horse_armor": "石马铠",
+  "item.cobblestone_armor.cobblestone_wolf_armor": "石狼铠",
+  "item.cobblestone_armor.tooltip.horse_armor": "以圆石打成的马铠，沉重而结实。",
+  "item.cobblestone_armor.tooltip.wolf_armor": "以圆石打成的狼铠，沉重而结实。"
+}
