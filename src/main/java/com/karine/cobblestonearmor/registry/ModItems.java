@@ -25,7 +25,7 @@ public final class ModItems {
         new Item.Settings().maxCount(1), "item.cobblestone_armor.tooltip.horse_armor");
     public static final Item COBBLESTONE_WOLF_ARMOR = registerAnimal(
         "cobblestone_wolf_armor", AnimalArmorItem.Type.CANINE,
-        new Item.Settings().maxCount(1).maxDamage(64), "item.cobblestone_armor.tooltip.wolf_armor");
+        new Item.Settings().maxCount(1).maxDamage(32), "item.cobblestone_armor.tooltip.wolf_armor");
 
     private static Item register(String name, ArmorItem.Type type) {
         Item item = Registry.register(
