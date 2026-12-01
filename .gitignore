@@ -1,12 +1,11 @@
-# Gradle / Loom
 build/
-.gradle/
 run/
-
-# 本地脚本产物
+.gradle/
 .research*
 __pycache__/
-
-# 编辑器
 .idea/
 *.iml
+
+# 本地测试会话
+*.fifo
+.*.log
