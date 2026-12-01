@@ -1,0 +1,51 @@
+{
+  "parent": "cobblestone_armor:root",
+  "display": {
+    "icon": {
+      "id": "cobblestone_armor:cobblestone_helmet"
+    },
+    "title": {
+      "translate": "advancement.cobblestone_armor.craft.title"
+    },
+    "description": {
+      "translate": "advancement.cobblestone_armor.craft.description"
+    },
+    "frame": "task",
+    "show_toast": true,
+    "announce_to_chat": true
+  },
+  "criteria": {
+    "helmet": {
+      "trigger": "minecraft:recipe_crafted",
+      "conditions": {
+        "recipe_id": "cobblestone_armor:cobblestone_helmet"
+      }
+    },
+    "chestplate": {
+      "trigger": "minecraft:recipe_crafted",
+      "conditions": {
+        "recipe_id": "cobblestone_armor:cobblestone_chestplate"
+      }
+    },
+    "leggings": {
+      "trigger": "minecraft:recipe_crafted",
+      "conditions": {
+        "recipe_id": "cobblestone_armor:cobblestone_leggings"
+      }
+    },
+    "boots": {
+      "trigger": "minecraft:recipe_crafted",
+      "conditions": {
+        "recipe_id": "cobblestone_armor:cobblestone_boots"
+      }
+    }
+  },
+  "requirements": [
+    [
+      "helmet",
+      "chestplate",
+      "leggings",
+      "boots"
+    ]
+  ]
+}

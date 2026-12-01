@@ -1,0 +1,29 @@
+{
+  "display": {
+    "icon": {
+      "id": "cobblestone_armor:cobblestone_chestplate"
+    },
+    "title": {
+      "translate": "advancement.cobblestone_armor.root.title"
+    },
+    "description": {
+      "translate": "advancement.cobblestone_armor.root.description"
+    },
+    "frame": "task",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "background": "minecraft:textures/block/cobblestone.png"
+  },
+  "criteria": {
+    "has_cobblestone": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "minecraft:cobblestone"
+          }
+        ]
+      }
+    }
+  }
+}

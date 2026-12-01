@@ -5,7 +5,13 @@ import com.karine.cobblestonearmor.registry.ModItems;
 import net.fabricmc.api.ModInitializer;
 import net.fabricmc.fabric.api.itemgroup.v1.ItemGroupEvents;
 import java.util.function.IntSupplier;
+import net.fabricmc.fabric.api.itemgroup.v1.FabricItemGroup;
+import net.minecraft.item.ItemGroup;
 import net.minecraft.item.ItemGroups;
+import net.minecraft.item.ItemStack;
+import net.minecraft.registry.Registries;
+import net.minecraft.registry.Registry;
+import net.minecraft.text.Text;
 import net.minecraft.util.Identifier;
 import org.slf4j.Logger;
 import org.slf4j.LoggerFactory;
@@ -26,6 +32,12 @@ public class CobblestoneArmorMod implements ModInitializer {
      */
     public static IntSupplier wornPiecesSupplier = () -> -1;
 
+    /** 运行期配置，见 {@link CobblestoneArmorConfig}。 */
+    public static CobblestoneArmorConfig config = new CobblestoneArmorConfig();
+
+    /** 独立的创造模式物品栏。 */
+    public static ItemGroup ITEM_GROUP;
+
     public static Identifier id(String path) {
         return Identifier.of(MOD_ID, path);
     }
@@ -36,12 +48,24 @@ public class CobblestoneArmorMod implements ModInitializer {
 
     @Override
     public void onInitialize() {
+        config = CobblestoneArmorConfig.load();
+
         ModArmorMaterials.init();
         ModItems.init();
         CobblestoneArmorEffects.init();
 
-        // 护甲在原版里属于「战斗」物品栏
+        // 护甲在原版里属于「战斗」物品栏，同时提供本模组的独立分组
         ItemGroupEvents.modifyEntriesEvent(ItemGroups.COMBAT).register(ModItems::addToCombatTab);
+
+        ITEM_GROUP = Registry.register(
+            Registries.ITEM_GROUP,
+            id("main"),
+            FabricItemGroup.builder()
+                .displayName(Text.translatable("itemGroup.cobblestone_armor"))
+                .icon(() -> new ItemStack(ModItems.COBBLESTONE_CHESTPLATE))
+                .entries((context, entries) -> ModItems.addToGroup(entries))
+                .build()
+        );
 
         LOGGER.info("圆石铠已加载：{} 件护甲。", ModItems.all().size());
     }

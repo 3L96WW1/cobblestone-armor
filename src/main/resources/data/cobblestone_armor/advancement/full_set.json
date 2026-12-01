@@ -1,0 +1,59 @@
+{
+  "parent": "cobblestone_armor:craft",
+  "display": {
+    "icon": {
+      "id": "cobblestone_armor:cobblestone_leggings"
+    },
+    "title": {
+      "translate": "advancement.cobblestone_armor.full_set.title"
+    },
+    "description": {
+      "translate": "advancement.cobblestone_armor.full_set.description"
+    },
+    "frame": "goal",
+    "show_toast": true,
+    "announce_to_chat": true
+  },
+  "criteria": {
+    "helmet": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "cobblestone_armor:cobblestone_helmet"
+          }
+        ]
+      }
+    },
+    "chestplate": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "cobblestone_armor:cobblestone_chestplate"
+          }
+        ]
+      }
+    },
+    "leggings": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "cobblestone_armor:cobblestone_leggings"
+          }
+        ]
+      }
+    },
+    "boots": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "cobblestone_armor:cobblestone_boots"
+          }
+        ]
+      }
+    }
+  }
+}

@@ -22,7 +22,7 @@ public final class ModItems {
     public static final Item COBBLESTONE_BOOTS = register("cobblestone_boots", ArmorItem.Type.BOOTS);
     public static final Item COBBLESTONE_HORSE_ARMOR = registerAnimal(
         "cobblestone_horse_armor", AnimalArmorItem.Type.EQUESTRIAN,
-        new Item.Settings().maxCount(1), "item.cobblestone_armor.tooltip.horse_armor");
+        new Item.Settings().maxCount(1).maxDamage(32), "item.cobblestone_armor.tooltip.horse_armor");
     public static final Item COBBLESTONE_WOLF_ARMOR = registerAnimal(
         "cobblestone_wolf_armor", AnimalArmorItem.Type.CANINE,
         new Item.Settings().maxCount(1).maxDamage(32), "item.cobblestone_armor.tooltip.wolf_armor");
@@ -58,6 +58,15 @@ public final class ModItems {
     }
 
     public static void addToCombatTab(ItemGroup.Entries entries) {
+        entries.add(COBBLESTONE_HELMET);
+        entries.add(COBBLESTONE_CHESTPLATE);
+        entries.add(COBBLESTONE_LEGGINGS);
+        entries.add(COBBLESTONE_BOOTS);
+        entries.add(COBBLESTONE_HORSE_ARMOR);
+        entries.add(COBBLESTONE_WOLF_ARMOR);
+    }
+
+    public static void addToGroup(ItemGroup.Entries entries) {
         entries.add(COBBLESTONE_HELMET);
         entries.add(COBBLESTONE_CHESTPLATE);
         entries.add(COBBLESTONE_LEGGINGS);

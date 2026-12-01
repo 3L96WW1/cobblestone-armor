@@ -12,7 +12,18 @@
   "item.cobblestone_armor.cobblestone_wolf_armor": "Cobblestone Wolf Armor",
   "item.cobblestone_armor.tooltip.horse_armor": "Horse armor hammered out of cobblestone. Heavy and sturdy.",
   "item.cobblestone_armor.tooltip.wolf_armor": "Wolf armor hammered out of cobblestone. Heavy and sturdy.",
-  "item.cobblestone_armor.tooltip.wolf_heavy": "◆ -8% movement speed",
-  "item.cobblestone_armor.tooltip.wolf_resistance": "◆ Resistance I: -20% damage taken",
-  "item.cobblestone_armor.tooltip.heavy": "Heavy"
+  "item.cobblestone_armor.tooltip.heavy": "Heavy",
+  "item.cobblestone_armor.tooltip.mount_slowdown": "◆ -8% movement speed",
+  "item.cobblestone_armor.tooltip.mount_resistance": "◆ Resistance I: -20% damage taken",
+  "itemGroup.cobblestone_armor": "Cobblestone Armor",
+  "advancement.cobblestone_armor.root.title": "Cobblestone Armor",
+  "advancement.cobblestone_armor.root.description": "Pick up cobblestone — stone stops blades too.",
+  "advancement.cobblestone_armor.craft.title": "Hand-Stacked",
+  "advancement.cobblestone_armor.craft.description": "Craft any piece of cobblestone armor.",
+  "advancement.cobblestone_armor.full_set.title": "A Walking Boulder",
+  "advancement.cobblestone_armor.full_set.description": "Collect the helmet, chestplate, leggings and boots.",
+  "advancement.cobblestone_armor.wolf.title": "Stone Dog",
+  "advancement.cobblestone_armor.wolf.description": "Put cobblestone wolf armor on a wolf.",
+  "advancement.cobblestone_armor.horse.title": "Stone Horse",
+  "advancement.cobblestone_armor.horse.description": "Put cobblestone horse armor on a horse."
 }

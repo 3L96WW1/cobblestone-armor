@@ -29,10 +29,8 @@ public class CobblestoneAnimalArmorItem extends AnimalArmorItem {
     public void appendTooltip(ItemStack stack, Item.TooltipContext context, List<Text> tooltip, TooltipType type) {
         tooltip.add(Text.translatable(loreKey).formatted(Formatting.GRAY, Formatting.ITALIC));
         tooltip.add(Text.translatable("item.cobblestone_armor.tooltip.heavy").formatted(Formatting.RED));
-        if (this.getType() == Type.CANINE) {
-            tooltip.add(Text.translatable("item.cobblestone_armor.tooltip.wolf_heavy").formatted(Formatting.DARK_GRAY));
-            tooltip.add(Text.translatable("item.cobblestone_armor.tooltip.wolf_resistance").formatted(Formatting.DARK_GRAY));
-        }
+        tooltip.add(Text.translatable("item.cobblestone_armor.tooltip.mount_slowdown").formatted(Formatting.DARK_GRAY));
+        tooltip.add(Text.translatable("item.cobblestone_armor.tooltip.mount_resistance").formatted(Formatting.DARK_GRAY));
         super.appendTooltip(stack, context, tooltip, type);
     }
 }

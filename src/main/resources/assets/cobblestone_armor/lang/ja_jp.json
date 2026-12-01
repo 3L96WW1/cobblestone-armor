@@ -12,7 +12,18 @@
   "item.cobblestone_armor.tooltip.worn": "装着済み：%s / %s",
   "item.cobblestone_armor.tooltip.horse_armor": "丸石で打ち出した馬鎧。重くて頑丈。",
   "item.cobblestone_armor.tooltip.wolf_armor": "丸石で打ち出したオオカミの鎧。重くて頑丈。",
-  "item.cobblestone_armor.tooltip.wolf_heavy": "◆ 移動速度 -8%",
-  "item.cobblestone_armor.tooltip.wolf_resistance": "◆ 耐性 I：受けるダメージ -20%",
-  "item.cobblestone_armor.tooltip.heavy": "重い"
+  "item.cobblestone_armor.tooltip.heavy": "重い",
+  "item.cobblestone_armor.tooltip.mount_slowdown": "◆ 移動速度 -8%",
+  "item.cobblestone_armor.tooltip.mount_resistance": "◆ 耐性 I：受けるダメージ -20%",
+  "itemGroup.cobblestone_armor": "丸石の鎧",
+  "advancement.cobblestone_armor.root.title": "丸石の鎧",
+  "advancement.cobblestone_armor.root.description": "丸石を拾おう——石でも刃は止められる。",
+  "advancement.cobblestone_armor.craft.title": "手積みの一着",
+  "advancement.cobblestone_armor.craft.description": "丸石の鎧をいずれか 1 つ作る。",
+  "advancement.cobblestone_armor.full_set.title": "歩く岩",
+  "advancement.cobblestone_armor.full_set.description": "ヘルメット、チェストプレート、レギンス、ブーツを揃える。",
+  "advancement.cobblestone_armor.wolf.title": "石の犬",
+  "advancement.cobblestone_armor.wolf.description": "オオカミに丸石のオオカミの鎧を着せる。",
+  "advancement.cobblestone_armor.horse.title": "石の馬",
+  "advancement.cobblestone_armor.horse.description": "馬に丸石の馬鎧を着せる。"
 }

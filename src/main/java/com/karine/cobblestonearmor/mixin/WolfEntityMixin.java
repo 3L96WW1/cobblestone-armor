@@ -1,10 +1,14 @@
 package com.karine.cobblestonearmor.mixin;
 
+import net.minecraft.entity.EquipmentSlot;
 import net.minecraft.entity.passive.WolfEntity;
+import net.minecraft.entity.player.PlayerEntity;
 import net.minecraft.item.AnimalArmorItem;
 import net.minecraft.item.Item;
 import net.minecraft.item.ItemStack;
 import net.minecraft.item.Items;
+import net.minecraft.recipe.Ingredient;
+import net.minecraft.util.Hand;
 import org.spongepowered.asm.mixin.Mixin;
 import org.spongepowered.asm.mixin.injection.At;
 import org.spongepowered.asm.mixin.injection.Redirect;
@@ -33,5 +37,27 @@ public class WolfEntityMixin {
         return item == Items.WOLF_ARMOR
             && stack.getItem() instanceof AnimalArmorItem animalArmor
             && animalArmor.getType() == AnimalArmorItem.Type.CANINE;
+    }
+
+    /**
+     * 修复时使用「狼身上那件护甲自己的修复材料」。
+     *
+     * <p>原版这段判断写死了 {@code ArmorMaterials.ARMADILLO} 的修复材料（犰狳鳞甲），
+     * 自定狼铠因此只能用鳞甲修。改为跟随当前所穿护甲的材质后，石狼铠就能用圆石修复。
+     */
+    @Redirect(
+        method = "interactMob",
+        at = @At(
+            value = "INVOKE",
+            target = "Lnet/minecraft/recipe/Ingredient;test(Lnet/minecraft/item/ItemStack;)Z"
+        )
+    )
+    private boolean cobblestoneArmorRepairIngredient(Ingredient ingredient, ItemStack stack, PlayerEntity player, Hand hand) {
+        WolfEntity wolf = (WolfEntity) (Object) this;
+        ItemStack armor = wolf.getEquippedStack(EquipmentSlot.BODY);
+        if (armor.getItem() instanceof AnimalArmorItem animalArmor) {
+            return animalArmor.getMaterial().value().repairIngredient().get().test(stack);
+        }
+        return ingredient.test(stack);
     }
 }

@@ -12,7 +12,18 @@
   "item.cobblestone_armor.tooltip.worn": "已穿戴 %s / %s 件",
   "item.cobblestone_armor.tooltip.horse_armor": "以圓石打成的馬鎧，沉重而結實。",
   "item.cobblestone_armor.tooltip.wolf_armor": "以圓石打成的狼鎧，沉重而結實。",
-  "item.cobblestone_armor.tooltip.wolf_heavy": "◆ 移動速度 -8%",
-  "item.cobblestone_armor.tooltip.wolf_resistance": "◆ 抗性提升 I：受到的傷害 -20%",
-  "item.cobblestone_armor.tooltip.heavy": "沉重"
+  "item.cobblestone_armor.tooltip.heavy": "沉重",
+  "item.cobblestone_armor.tooltip.mount_slowdown": "◆ 移動速度 -8%",
+  "item.cobblestone_armor.tooltip.mount_resistance": "◆ 抗性提升 I：受到的傷害 -20%",
+  "itemGroup.cobblestone_armor": "圓石鎧",
+  "advancement.cobblestone_armor.root.title": "圓石鎧",
+  "advancement.cobblestone_armor.root.description": "撿起一塊圓石——石頭也能擋刀。",
+  "advancement.cobblestone_armor.craft.title": "親手砌一套",
+  "advancement.cobblestone_armor.craft.description": "用圓石製作任意一件圓石鎧。",
+  "advancement.cobblestone_armor.full_set.title": "會走路的石頭",
+  "advancement.cobblestone_armor.full_set.description": "湊齊頭盔、胸甲、護腿與靴子。",
+  "advancement.cobblestone_armor.wolf.title": "石頭狗",
+  "advancement.cobblestone_armor.wolf.description": "給狼穿上石狼鎧。",
+  "advancement.cobblestone_armor.horse.title": "石頭馬",
+  "advancement.cobblestone_armor.horse.description": "給馬穿上石馬鎧。"
 }

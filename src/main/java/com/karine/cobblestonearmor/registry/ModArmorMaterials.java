@@ -20,7 +20,7 @@ import net.minecraft.sound.SoundEvents;
  * 圆石护甲材质。
  *
  * <p>数值定位在铁与锁链之间：护甲值合计 16（铁 15，钻石 20），本身不带韧性与击退抗性
- * （这两项在穿戴齐全时由全套效果提供），耐久倍率 13，略低于铁甲；附魔性 5。
+ * （这两项在穿戴齐全时由全套效果提供），耐久倍率 13，略低于铁甲；附魔性 11。
  * 修理材料就是圆石本身。
  * 代价是重：每件降低 3% 移动速度，见 {@link com.karine.cobblestonearmor.CobblestoneArmorEffects}。
  */
@@ -36,7 +36,7 @@ public final class ModArmorMaterials {
         COBBLESTONE_KEY,
         new ArmorMaterial(
             defense(),
-            5,
+            11,   // 附魔性：介于钻石（10）与铁（14）之间
             stoneEquipSound(),
             () -> Ingredient.ofItems(Items.COBBLESTONE),
             List.of(new ArmorMaterial.Layer(CobblestoneArmorMod.id("cobblestone"))),
