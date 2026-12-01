@@ -6,7 +6,7 @@
   "item.cobblestone_armor.tooltip.lore": "Forged from cobblestone. Heavy, but dependable.",
   "item.cobblestone_armor.tooltip.set.title": "Set Bonus",
   "item.cobblestone_armor.tooltip.set.piece": "Per piece: -3% movement speed",
-  "item.cobblestone_armor.tooltip.set.full": "Full set: +2 armor toughness, +10% knockback resistance",
+  "item.cobblestone_armor.tooltip.set.full": "Full set: +3 armor toughness, +15% knockback resistance",
   "item.cobblestone_armor.tooltip.worn": "Worn: %s / %s",
   "item.cobblestone_armor.cobblestone_horse_armor": "Cobblestone Horse Armor",
   "item.cobblestone_armor.cobblestone_wolf_armor": "Cobblestone Wolf Armor",

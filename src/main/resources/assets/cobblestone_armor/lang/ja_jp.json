@@ -8,7 +8,7 @@
   "item.cobblestone_armor.tooltip.lore": "丸石を組み上げた鎧。重いが頑丈。",
   "item.cobblestone_armor.tooltip.set.title": "セット効果",
   "item.cobblestone_armor.tooltip.set.piece": "1 部位ごと：移動速度 -3%",
-  "item.cobblestone_armor.tooltip.set.full": "4 部位：防具強度 +2、ノックバック耐性 +10%",
+  "item.cobblestone_armor.tooltip.set.full": "4 部位：防具強度 +3、ノックバック耐性 +15%",
   "item.cobblestone_armor.tooltip.worn": "装着済み：%s / %s",
   "item.cobblestone_armor.tooltip.horse_armor": "丸石で打ち出した馬鎧。重くて頑丈。",
   "item.cobblestone_armor.tooltip.wolf_armor": "丸石で打ち出したオオカミの鎧。重くて頑丈。",

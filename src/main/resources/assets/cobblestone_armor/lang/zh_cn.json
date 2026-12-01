@@ -6,7 +6,7 @@
   "item.cobblestone_armor.tooltip.lore": "由圆石拼合而成，沉重而可靠",
   "item.cobblestone_armor.tooltip.set.title": "套装效果",
   "item.cobblestone_armor.tooltip.set.piece": "每件：移动速度 -3%",
-  "item.cobblestone_armor.tooltip.set.full": "四件：护甲韧性 +2，击退抗性 +10%",
+  "item.cobblestone_armor.tooltip.set.full": "四件：护甲韧性 +3，击退抗性 +15%",
   "item.cobblestone_armor.tooltip.worn": "已穿戴 %s / %s 件",
   "item.cobblestone_armor.cobblestone_horse_armor": "石马铠",
   "item.cobblestone_armor.cobblestone_wolf_armor": "石狼铠",
