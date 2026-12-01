@@ -19,8 +19,8 @@ import net.minecraft.sound.SoundEvents;
 /**
  * 圆石护甲材质。
  *
- * <p>数值定位在铁与锁链之间：护甲值合计 10（铁 15），本身不带韧性与击退抗性
- * （这两项在穿戴齐全时由全套效果提供），耐久倍率 15 与铁甲同档；附魔性 5。
+ * <p>数值定位在铁与锁链之间：护甲值合计 16（铁 15，钻石 20），本身不带韧性与击退抗性
+ * （这两项在穿戴齐全时由全套效果提供），耐久倍率 13，略低于铁甲；附魔性 5。
  * 修理材料就是圆石本身。
  * 代价是重：每件降低 3% 移动速度，见 {@link com.karine.cobblestonearmor.CobblestoneArmorEffects}。
  */
@@ -28,8 +28,8 @@ public final class ModArmorMaterials {
     public static final RegistryKey<ArmorMaterial> COBBLESTONE_KEY =
         RegistryKey.of(RegistryKeys.ARMOR_MATERIAL, CobblestoneArmorMod.id("cobblestone"));
 
-    /** 耐久倍率：与原版铁甲同档（头盔 165 / 胸甲 240 / 护腿 225 / 靴子 195）。 */
-    public static final int DURABILITY_MULTIPLIER = 15;
+    /** 耐久倍率：略低于原版铁甲（头盔 143 / 胸甲 208 / 护腿 195 / 靴子 169）。 */
+    public static final int DURABILITY_MULTIPLIER = 13;
 
     public static final RegistryEntry<ArmorMaterial> COBBLESTONE = Registry.registerReference(
         Registries.ARMOR_MATERIAL,
@@ -47,11 +47,11 @@ public final class ModArmorMaterials {
 
     private static Map<ArmorItem.Type, Integer> defense() {
         Map<ArmorItem.Type, Integer> defense = new EnumMap<>(ArmorItem.Type.class);
-        defense.put(ArmorItem.Type.HELMET, 2);
-        defense.put(ArmorItem.Type.CHESTPLATE, 4);
-        defense.put(ArmorItem.Type.LEGGINGS, 3);
-        defense.put(ArmorItem.Type.BOOTS, 1);
-        defense.put(ArmorItem.Type.BODY, 4);   // 马铠 / 狼铠
+        defense.put(ArmorItem.Type.HELMET, 3);
+        defense.put(ArmorItem.Type.CHESTPLATE, 6);
+        defense.put(ArmorItem.Type.LEGGINGS, 5);
+        defense.put(ArmorItem.Type.BOOTS, 2);
+        defense.put(ArmorItem.Type.BODY, 5);   // 马铠 / 狼铠
         return defense;
     }
 
