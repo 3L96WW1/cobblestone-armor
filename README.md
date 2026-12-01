@@ -11,6 +11,7 @@
 - Minecraft **1.21.1**
 - **Fabric**（Loader ≥ 0.16.0，需要 Fabric API）
 - mod id：`cobblestone_armor`
+- 版本：`1.0.0+1.21.1`（`+` 后为适配的游戏版本，mod 列表与 jar 文件名都会带上）
 
 ![预览](./docs/preview.png)
 
@@ -148,7 +149,7 @@
 ## 安装
 
 1. 安装对应 1.21.1 的 Fabric Loader 与 [Fabric API](https://modrinth.com/mod/fabric-api)。
-2. 将 `build/libs/cobblestone-armor-1.0.0.jar` 放入 `.minecraft/mods/`。
+2. 将 `build/libs/cobblestone-armor-1.0.0+1.21.1.jar` 放入 `.minecraft/mods/`。
 3. 启动游戏。物品位于创造模式「战斗」物品栏，也可直接在工作台合成。
 
 ## 开发与构建
