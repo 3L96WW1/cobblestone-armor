@@ -178,11 +178,26 @@ python3 tools/preview_humanoid.py  # 可选：输出穿戴预览图
 - **破损外观**：狼铠的裂纹贴图路径在原版里写死为 `minecraft:`，因此石狼铠破损时显示的是原版鳞甲灰裂纹。
 - **无自定义进度/成就**：目前只包含配方解锁进度，没有「集齐全套」之类的玩法成就。
 - **无配置项**：减速比例（每件 3%）与全套加成（韧性 +2、击退 +10%）暂不可配置。
-- **贴图素材**：石材取自 Mojang 的圆石方块贴图，公开发布前建议替换为自绘材质。
-- **仅中英双语**：只提供 `zh_cn` 与 `en_us`。
+
 - **无自动化测试**：验证依赖脚本化的服务端实测，尚未引入 GameTest。
 - **版本范围**：仅针对 1.21.1 开发与验证。
 
+## 语言
+
+提供 `zh_cn`（简体中文）、`zh_tw`（繁體中文）、`en_us`（English）、`ja_jp`（日本語）四种语言，
+键位与英文文件保持一致（可用下方脚本校验）：
+
+```bash
+python3 - <<'EOF'
+import json, pathlib
+lang = pathlib.Path('src/main/resources/assets/cobblestone_armor/lang')
+base = set(json.loads((lang / 'en_us.json').read_text()))
+for f in sorted(lang.glob('*.json')):
+    print(f.name, len(json.loads(f.read_text())), '缺少:', base - set(json.loads(f.read_text())) or '无')
+EOF
+```
+
 ## 许可
 
-MIT License。见 [LICENSE](./LICENSE)。
+- 代码：MIT License，见 [LICENSE](./LICENSE)。
+- 贴图素材来源与处理方式：见 [NOTICE.md](./NOTICE.md)。
