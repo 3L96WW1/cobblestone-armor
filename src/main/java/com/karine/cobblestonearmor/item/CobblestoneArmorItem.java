@@ -25,6 +25,7 @@ public class CobblestoneArmorItem extends ArmorItem {
     @Override
     public void appendTooltip(ItemStack stack, Item.TooltipContext context, List<Text> tooltip, TooltipType type) {
         tooltip.add(Text.translatable("item.cobblestone_armor.tooltip.lore").formatted(Formatting.GRAY, Formatting.ITALIC));
+        tooltip.add(Text.translatable("item.cobblestone_armor.tooltip.heavy").formatted(Formatting.RED));
         tooltip.add(Text.empty());
         tooltip.add(Text.translatable("item.cobblestone_armor.tooltip.set.title").formatted(Formatting.GOLD));
 

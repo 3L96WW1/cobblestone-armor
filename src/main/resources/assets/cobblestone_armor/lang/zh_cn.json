@@ -11,5 +11,8 @@
   "item.cobblestone_armor.cobblestone_horse_armor": "石马铠",
   "item.cobblestone_armor.cobblestone_wolf_armor": "石狼铠",
   "item.cobblestone_armor.tooltip.horse_armor": "以圆石打成的马铠，沉重而结实。",
-  "item.cobblestone_armor.tooltip.wolf_armor": "以圆石打成的狼铠，沉重而结实。"
+  "item.cobblestone_armor.tooltip.wolf_armor": "以圆石打成的狼铠，沉重而结实。",
+  "item.cobblestone_armor.tooltip.wolf_heavy": "◆ 移动速度 -8%",
+  "item.cobblestone_armor.tooltip.wolf_resistance": "◆ 抗性提升 I：受到的伤害 -20%",
+  "item.cobblestone_armor.tooltip.heavy": "沉重"
 }

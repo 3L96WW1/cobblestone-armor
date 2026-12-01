@@ -11,5 +11,8 @@
   "item.cobblestone_armor.tooltip.set.full": "四件：護甲韌性 +2，擊退抗性 +10%",
   "item.cobblestone_armor.tooltip.worn": "已穿戴 %s / %s 件",
   "item.cobblestone_armor.tooltip.horse_armor": "以圓石打成的馬鎧，沉重而結實。",
-  "item.cobblestone_armor.tooltip.wolf_armor": "以圓石打成的狼鎧，沉重而結實。"
+  "item.cobblestone_armor.tooltip.wolf_armor": "以圓石打成的狼鎧，沉重而結實。",
+  "item.cobblestone_armor.tooltip.wolf_heavy": "◆ 移動速度 -8%",
+  "item.cobblestone_armor.tooltip.wolf_resistance": "◆ 抗性提升 I：受到的傷害 -20%",
+  "item.cobblestone_armor.tooltip.heavy": "沉重"
 }

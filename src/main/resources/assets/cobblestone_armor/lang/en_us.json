@@ -11,5 +11,8 @@
   "item.cobblestone_armor.cobblestone_horse_armor": "Cobblestone Horse Armor",
   "item.cobblestone_armor.cobblestone_wolf_armor": "Cobblestone Wolf Armor",
   "item.cobblestone_armor.tooltip.horse_armor": "Horse armor hammered out of cobblestone. Heavy and sturdy.",
-  "item.cobblestone_armor.tooltip.wolf_armor": "Wolf armor hammered out of cobblestone. Heavy and sturdy."
+  "item.cobblestone_armor.tooltip.wolf_armor": "Wolf armor hammered out of cobblestone. Heavy and sturdy.",
+  "item.cobblestone_armor.tooltip.wolf_heavy": "◆ -8% movement speed",
+  "item.cobblestone_armor.tooltip.wolf_resistance": "◆ Resistance I: -20% damage taken",
+  "item.cobblestone_armor.tooltip.heavy": "Heavy"
 }
