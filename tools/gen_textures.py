@@ -129,7 +129,7 @@ def build_layer(name: str, seed: int) -> Image.Image:
     return out
 
 
-def build_entity_texture(ref_rel: str, out_rel: str, seed: int) -> None:
+def build_entity_texture(ref_rel: str, out_rel: str, seed: int, shade: float = 0.78) -> None:
     """动物护甲实体贴图：用原版贴图的覆盖范围裁切，内部填圆石。"""
     ref = load_reference(ref_rel)
     rng = random.Random(seed)
@@ -140,7 +140,7 @@ def build_entity_texture(ref_rel: str, out_rel: str, seed: int) -> None:
         for x in range(ref.size[0]):
             if ref.getpixel((x, y))[3] == 0:
                 continue
-            value = tone(stone_at(x + offset[0], y + offset[1]))
+            value = tone(stone_at(x + offset[0], y + offset[1]) * shade)
             pixels[x, y] = (value, value, value, 255)
     target = ASSETS / out_rel
     target.parent.mkdir(parents=True, exist_ok=True)
@@ -182,11 +182,13 @@ def main() -> None:
         "entity/horse/armor/horse_armor_iron.png",
         "textures/entity/horse/armor/horse_armor_cobblestone.png",
         seed=6301,
+        shade=0.66,
     )
     build_entity_texture(
         "entity/wolf/wolf_armor.png",
         "textures/entity/wolf/wolf_armor.png",
         seed=6401,
+        shade=0.58,
     )
 
     build_icon(items["chestplate"]).save(ASSETS / "icon.png")

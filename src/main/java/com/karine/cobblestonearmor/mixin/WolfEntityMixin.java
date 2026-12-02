@@ -9,9 +9,12 @@ import net.minecraft.item.ItemStack;
 import net.minecraft.item.Items;
 import net.minecraft.recipe.Ingredient;
 import net.minecraft.util.Hand;
+import net.minecraft.util.ActionResult;
 import org.spongepowered.asm.mixin.Mixin;
 import org.spongepowered.asm.mixin.injection.At;
+import org.spongepowered.asm.mixin.injection.Inject;
 import org.spongepowered.asm.mixin.injection.Redirect;
+import org.spongepowered.asm.mixin.injection.callback.CallbackInfoReturnable;
 
 /**
  * 让自定狼铠也能给狼穿上。
@@ -37,6 +40,43 @@ public class WolfEntityMixin {
         return item == Items.WOLF_ARMOR
             && stack.getItem() instanceof AnimalArmorItem animalArmor
             && animalArmor.getType() == AnimalArmorItem.Type.CANINE;
+    }
+
+    /**
+     * 让 {@code hasArmor()} 认得自定狼铠。
+     *
+     * <p>原版实现是 {@code getBodyArmor().isOf(Items.WOLF_ARMOR)}，因此自定狼铠虽然穿上了，
+     * 渲染层与「用剪刀取下」等逻辑都认不出来。这里把判定放宽为「原版狼铠或任何 CANINE 动物护甲」。
+     */
+    @Redirect(
+        method = "hasArmor",
+        at = @At(value = "INVOKE", target = "Lnet/minecraft/item/ItemStack;isOf(Lnet/minecraft/item/Item;)Z")
+    )
+    private boolean cobblestoneArmorHasArmor(ItemStack stack, Item item) {
+        if (stack.isOf(item)) {
+            return true;
+        }
+        return item == Items.WOLF_ARMOR
+            && stack.getItem() instanceof AnimalArmorItem animalArmor
+            && animalArmor.getType() == AnimalArmorItem.Type.CANINE;
+    }
+
+    /**
+     * 主手空、副手持圆石狼铠时，也能通过右键装备。
+     *
+     * <p>原版只处理「参与交互的那只手」，空手右键会先把狼切换成坐下，副手永远轮不到。
+     * 这里在主手为空时把交互转交给副手，其余判定仍走原版。
+     */
+    @Inject(method = "interactMob", at = @At("HEAD"), cancellable = true)
+    private void cobblestoneArmorOffhandEquip(PlayerEntity player, Hand hand, CallbackInfoReturnable<ActionResult> cir) {
+        if (hand != Hand.MAIN_HAND || !player.getMainHandStack().isEmpty()) {
+            return;
+        }
+        ItemStack offhand = player.getOffHandStack();
+        if (offhand.getItem() instanceof AnimalArmorItem armor && armor.getType() == AnimalArmorItem.Type.CANINE) {
+            WolfEntity wolf = (WolfEntity) (Object) this;
+            cir.setReturnValue(wolf.interactMob(player, Hand.OFF_HAND));
+        }
     }
 
     /**
