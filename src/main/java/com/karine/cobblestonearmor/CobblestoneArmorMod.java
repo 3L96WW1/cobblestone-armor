@@ -53,6 +53,7 @@ public class CobblestoneArmorMod implements ModInitializer {
         ModArmorMaterials.init();
         ModItems.init();
         CobblestoneArmorEffects.init();
+        SelfTestCommand.init();
 
         // 护甲在原版里属于「战斗」物品栏，同时提供本模组的独立分组
         ItemGroupEvents.modifyEntriesEvent(ItemGroups.COMBAT).register(ModItems::addToCombatTab);
