@@ -67,6 +67,10 @@ public class CobblestoneArmorMod implements ModInitializer {
                 .build()
         );
 
-        LOGGER.info("圆石铠已加载：{} 件护甲。", ModItems.all().size());
+        String version = net.fabricmc.loader.api.FabricLoader.getInstance()
+            .getModContainer(MOD_ID)
+            .map(container -> container.getMetadata().getVersion().getFriendlyString())
+            .orElse("unknown");
+        LOGGER.info("圆石铠 {} 已加载：{} 件护甲（狼铠装备/渲染/修复修正已启用）。", version, ModItems.all().size());
     }
 }
