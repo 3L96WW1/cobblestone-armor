@@ -273,6 +273,11 @@ for f in sorted(lang.glob('*.json')):
 EOF
 ```
 
+## 发布
+
+面向 MCMod 词条的发布材料见 [docs/mcmod-release.md](./docs/mcmod-release.md)（填表字段 + 截图清单 + 检查清单），
+可直接粘贴的正文见 [docs/mcmod-body.md](./docs/mcmod-body.md)。
+
 ## 许可
 
 - 代码：MIT License，见 [LICENSE](./LICENSE)。
